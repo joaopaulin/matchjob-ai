@@ -16,7 +16,7 @@ Este projeto nasceu como estudo prático de **SDD (Software Design Document)** e
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/seu-usuario/jobmatch-ai.git
+git clone https://github.com/joaopaulin/jobmatch-ai.git
 cd jobmatch-ai
 
 # 2. Configurar credenciais
